@@ -1,0 +1,160 @@
+/* ===== Global ===== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+
+body{
+
+    min-height:100vh;
+
+    background:#f8f9fc;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+
+
+/* ===== Profile Card ===== */
+
+
+.profile-card{
+
+    width:380px;
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.1);
+
+}
+
+
+
+/* Profile Image */
+
+
+.profile-img{
+
+    width:120px;
+
+    height:120px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    border:5px solid #4361ee;
+
+    margin-bottom:20px;
+
+}
+
+
+
+/* Name */
+
+
+.profile-card h2{
+
+    font-size:28px;
+
+    color:#4361ee;
+
+    margin-bottom:15px;
+
+}
+
+
+
+/* Details */
+
+
+.profile-card p{
+
+    color:#666;
+
+    margin:8px 0;
+
+    font-size:16px;
+
+}
+
+
+
+/* Buttons */
+
+
+.buttons{
+
+    margin-top:30px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+
+}
+
+
+
+.buttons a{
+
+    text-decoration:none;
+
+    padding:12px;
+
+    border-radius:25px;
+
+    background:#4361ee;
+
+    color:white;
+
+    font-weight:500;
+
+    transition:.3s;
+
+}
+
+
+
+.buttons a:hover{
+
+    background:#3046c7;
+
+    transform:translateY(-2px);
+
+}
+
+
+
+/* Different color for logout */
+
+.buttons a:last-child{
+
+    background:#ef233c;
+
+}
+
+
+
+.buttons a:last-child:hover{
+
+    background:#c9182b;
+
+}

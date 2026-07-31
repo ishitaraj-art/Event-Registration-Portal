@@ -1,0 +1,528 @@
+/* ===== Global ===== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f8f9fc;
+    color:#333;
+}
+
+
+
+/* ===== Header ===== */
+
+header{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:20px 8%;
+
+    background:white;
+
+    box-shadow:0 4px 15px rgba(0,0,0,0.08);
+
+    position:sticky;
+    top:0;
+    z-index:100;
+
+}
+
+
+.logo{
+
+    font-size:26px;
+    font-weight:700;
+    color:#4361ee;
+
+}
+
+
+.logo i{
+
+    margin-right:8px;
+
+}
+
+
+nav{
+
+    display:flex;
+    gap:30px;
+
+}
+
+
+nav a{
+
+    text-decoration:none;
+    color:#333;
+    font-weight:500;
+
+    transition:.3s;
+
+}
+
+
+nav a:hover{
+
+    color:#4361ee;
+
+}
+
+
+
+/* ===== Buttons ===== */
+
+
+.buttons a{
+
+    text-decoration:none;
+
+    padding:10px 25px;
+
+    border-radius:25px;
+
+    margin-left:10px;
+
+    font-weight:500;
+
+}
+
+
+.login{
+
+    color:#4361ee;
+
+    border:2px solid #4361ee;
+
+}
+
+
+.register{
+
+    background:#4361ee;
+
+    color:white;
+
+}
+
+
+
+.register:hover{
+
+    background:#3046c7;
+
+}
+
+
+
+/* ===== Hero ===== */
+
+
+.hero{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    padding:70px 8%;
+
+    min-height:500px;
+
+}
+
+
+.hero-text{
+
+    width:50%;
+
+}
+
+
+.hero-text h1{
+
+    font-size:52px;
+
+    line-height:1.2;
+
+    font-weight:700;
+
+}
+
+
+.hero-text span{
+
+    color:#4361ee;
+
+}
+
+
+.hero-text p{
+
+    margin:25px 0;
+
+    color:#666;
+
+    font-size:18px;
+
+}
+
+
+
+.explore{
+
+    display:inline-flex;
+
+    gap:10px;
+
+    align-items:center;
+
+    background:#4361ee;
+
+    color:white;
+
+    padding:14px 30px;
+
+    border-radius:30px;
+
+    text-decoration:none;
+
+    transition:.3s;
+
+}
+
+
+.explore:hover{
+
+    transform:translateY(-3px);
+
+}
+
+
+
+.hero-image img{
+
+    width:450px;
+
+    border-radius:25px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.2);
+
+}
+
+
+
+/* ===== Featured Events ===== */
+
+
+.featured{
+
+    padding:60px 8%;
+
+}
+
+
+.title{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:35px;
+
+}
+
+
+
+.title h2{
+
+    font-size:35px;
+
+}
+
+
+.title span{
+
+    color:#4361ee;
+
+}
+
+
+.title a{
+
+    text-decoration:none;
+
+    color:#4361ee;
+
+}
+
+
+
+/* Cards */
+
+
+.cards{
+
+    display:flex;
+
+    gap:30px;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+}
+
+
+
+.card{
+
+    width:320px;
+
+    background:white;
+
+    border-radius:18px;
+
+    overflow:hidden;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+    position:relative;
+
+}
+
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+
+
+.card img{
+
+    width:100%;
+
+    height:210px;
+
+    object-fit:cover;
+
+}
+
+
+
+.date{
+
+    position:absolute;
+
+    top:15px;
+
+    left:15px;
+
+    background:white;
+
+    padding:10px;
+
+    border-radius:10px;
+
+    text-align:center;
+
+    font-weight:700;
+
+    color:#4361ee;
+
+}
+
+
+
+.date span{
+
+    display:block;
+
+    font-size:12px;
+
+}
+
+
+
+.content{
+
+    padding:20px;
+
+}
+
+
+
+.content h3{
+
+    margin-bottom:15px;
+
+}
+
+
+
+.content p{
+
+    color:#666;
+
+    margin:8px 0;
+
+}
+
+
+
+.content i{
+
+    color:#4361ee;
+
+    margin-right:8px;
+
+}
+
+
+
+.bottom{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-top:20px;
+
+}
+
+
+.bottom h4{
+
+    color:#4361ee;
+
+    font-size:20px;
+
+}
+
+
+
+.bottom a{
+
+    background:#4361ee;
+
+    color:white;
+
+    padding:8px 18px;
+
+    border-radius:20px;
+
+    text-decoration:none;
+
+}
+
+
+
+/* ===== Footer ===== */
+
+
+footer{
+
+    background:#111827;
+
+    color:white;
+
+    display:flex;
+
+    justify-content:space-around;
+
+    padding:50px 8%;
+
+    flex-wrap:wrap;
+
+    gap:30px;
+
+}
+
+
+.footer-box{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:10px;
+
+}
+
+
+
+.footer-box a{
+
+    color:#ddd;
+
+    text-decoration:none;
+
+}
+
+
+
+.social{
+
+    display:flex;
+
+    gap:15px;
+
+    font-size:22px;
+
+}
+
+
+
+.copyright{
+
+    background:#0b1220;
+
+    color:white;
+
+    text-align:center;
+
+    padding:15px;
+
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+header{
+    flex-direction:column;
+    gap:20px;
+}
+
+.hero{
+    flex-direction:column;
+    text-align:center;
+}
+
+.hero-image{
+    text-align:center;
+}
+
+.hero-text h1{
+    font-size:42px;
+    line-height:55px;
+}
+
+}
