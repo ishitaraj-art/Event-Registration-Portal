@@ -35,6 +35,7 @@ $user = mysqli_fetch_assoc($result);
 
 <body>
 
+
 <div class="profile-card">
 
 <img src="images/profile.png" class="profile-img">
@@ -48,6 +49,9 @@ $user = mysqli_fetch_assoc($result);
 <div class="buttons">
 
 <a href="logout.php">Logout</a>
+<a href="events.php" class="back-btn">
+    <i class="fa-solid fa-arrow-left"></i> Back to Events
+</a>
 
 </div>
 

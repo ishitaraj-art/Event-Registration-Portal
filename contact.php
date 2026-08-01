@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Contact Us | EventPortal</title>
+<title>Contact Us | EventSphere</title>
 
 <link rel="stylesheet" href="css/contact.css">
 
@@ -22,7 +22,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
 
 <div class="logo">
 <i class="fa-solid fa-ticket"></i>
-EventPortal
+EventSphere
 </div>
 
 <nav>
@@ -62,7 +62,7 @@ EventPortal
 
 <p><i class="fa-solid fa-phone"></i> +91 9876543210</p>
 
-<p><i class="fa-solid fa-envelope"></i> support@eventportal.com</p>
+<p><i class="fa-solid fa-envelope"></i> support@EventSphere.com</p>
 
 <div class="social">
 
@@ -104,7 +104,7 @@ Send Message
 
 <div class="footer-box">
 
-<h3>EventPortal</h3>
+<h3>EventSphere</h3>
 
 <p>Your one-stop platform for event registration and booking.</p>
 

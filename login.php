@@ -31,7 +31,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
 
 <i class="fa-solid fa-ticket"></i>
 
-<h2>EventPortal</h2>
+<h2>EventSphere</h2>
 
 </a>
 

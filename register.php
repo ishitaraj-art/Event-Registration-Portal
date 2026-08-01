@@ -26,7 +26,7 @@
 
 <i class="fa-solid fa-ticket"></i>
 
-<h2>EventPortal</h2>
+<h2>EventSphere</h2>
 
 </a>
 

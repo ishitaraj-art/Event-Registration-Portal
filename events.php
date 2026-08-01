@@ -32,7 +32,7 @@ $result = mysqli_query($conn, $sql);
 <header>
 
 <div class="logo">
-    EventPortal
+    EventSphere
 </div>
 
 <nav>
