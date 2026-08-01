@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>About Us | EventSphere</title>
+<title>About Us | EventPortal</title>
 
 <link rel="stylesheet" href="css/about.css">
 
@@ -22,7 +22,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
 
 <div class="logo">
 <i class="fa-solid fa-ticket"></i>
-EventSphere
+EventPortal
 </div>
 
 <nav>
@@ -47,7 +47,7 @@ EventSphere
 
 <section class="hero">
 
-<h1>About EventSphere</h1>
+<h1>About EventPortal</h1>
 
 <p>
 
@@ -66,7 +66,7 @@ Your trusted platform for discovering and booking exciting events quickly, secur
 
 <p>
 
-EventSphere is a web-based Event Booking System developed using HTML, CSS, JavaScript, PHP, and MySQL. It enables users to browse upcoming events, book tickets online, and manage their bookings effortlessly. Administrators can manage events, users, and bookings through a secure dashboard.
+EventPortal is a web-based Event Booking System developed using HTML, CSS, JavaScript, PHP, and MySQL. It enables users to browse upcoming events, book tickets online, and manage their bookings effortlessly. Administrators can manage events, users, and bookings through a secure dashboard.
 
 </p>
 
@@ -83,7 +83,7 @@ EventSphere is a web-based Event Booking System developed using HTML, CSS, JavaS
 
 <section class="features">
 
-<h2>Why Choose EventSphere?</h2>
+<h2>Why Choose EventPortal?</h2>
 
 <div class="feature-box">
 
@@ -172,7 +172,7 @@ EventSphere is a web-based Event Booking System developed using HTML, CSS, JavaS
 
 <div class="footer-box">
 
-<h3>EventSphere</h3>
+<h3>EventPortal</h3>
 
 <p>Your one-stop platform for event registration and booking.</p>
 
